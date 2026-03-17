@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE tiles-definitions PUBLIC
+        "-//Apache Software Foundation//DTD Tiles Configuration 3.0//EN"
+        "http://tiles.apache.org/dtds/tiles-config_3_0.dtd">
+
+<tiles-definitions>
+    <definition name="base.layout" template="/WEB-INF/layouts/layout.jsp">
+        <put-attribute name="title" value="" />
+        <put-attribute name="body" value="" />
+    </definition>
+
+    <definition name="products" extends="base.layout">
+        <put-attribute name="title" value="Our Products" />
+        <put-attribute name="body" value="/WEB-INF/views/products.jsp" />
+    </definition>
+
+    <definition name="home" extends="base.layout">
+        <put-attribute name="title" value="Welcome Home" />
+        <put-attribute name="body" value="/WEB-INF/views/home.jsp" />
+    </definition>
+</tiles-definitions>
